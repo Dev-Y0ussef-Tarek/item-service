@@ -1,0 +1,25 @@
+<Context>
+
+    <Resource name="jdbc/itemsdb"
+              auth="Container"
+              type="javax.sql.DataSource"
+              username="HR"
+              password="New$Version22"
+              driverClassName="oracle.jdbc.OracleDriver"
+              url="jdbc:oracle:thin:@//localhost:1521/orclpdb"
+              maxTotal="20"
+              maxIdle="10"
+              maxWaitMillis="-1"/>
+
+    <Resource name="jdbc/usersdb"
+              auth="Container"
+              type="javax.sql.DataSource"
+              username="HR"
+              password="New$Version22"
+              driverClassName="oracle.jdbc.OracleDriver"
+              url="jdbc:oracle:thin:@//localhost:1521/orclpdb"
+              maxTotal="20"
+              maxIdle="10"
+              maxWaitMillis="-1"/>
+
+</Context>
